@@ -1,0 +1,4 @@
+mpicc program.c -o program
+mpirun -np 4 ./program
+or 
+mpiexec -np 4 ./program
